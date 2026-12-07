@@ -7,6 +7,10 @@ node_modules/
 __pycache__/
 .claude/
 .cc-workbench/
+
+# Object catalog demo generated artifacts (construction plan/traces are
+# regenerated deterministically by run_demo.py; catalog data is local state).
+/runs/
 .next/
 .nuxt/
 target/
